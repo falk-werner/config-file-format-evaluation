@@ -1,17 +1,10 @@
 {
     "name": "ConfigFileEvaluation",
     "build": {
-        "dockerfile": "../Dockerfile",
-        "context": ".",
-        "target": "devcontainer"
+        "dockerfile": "Dockerfile",
+        "context": "."
     },
-    "remoteUser": "user",
-    "mounts": [{
-        "source": "${localEnv:HOME}/.ssh",
-        "target": "/home/user/.ssh",
-        "type": "bind"
-    }],
-    
+    "remoteUser": "ubuntu",
     "customizations": {
         "vscode": {
             "extensions": [
